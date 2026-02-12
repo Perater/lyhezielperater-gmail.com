@@ -1,0 +1,32 @@
+<!doctype html>
+
+<html>
+	<head>
+		<title>
+			Test Workflow using N8N
+		</title>
+	</head>
+	<body>
+		<center>
+			<table style="width:500px" cellpaddding="10px">
+				<form method="post" action="https://lyhezielperater.app.n8n.cloud/webhook-test/Send-Mail">
+					<tr>
+						<th>To </th>
+						<td><input type="text" name="to"></td>
+					</tr>
+					<tr>
+						<th>Subject </th>
+						<td><input type="text" name="subject"></td>
+					</tr>
+					<tr>
+						<th>Message </th>
+						<td><input type="text" name="message"></td>
+					</tr>
+					<tr>
+						<td colspan="2"><center><input type="submit" name="submit" value="SendMail"></center></td>
+					</tr>
+				</form>
+			</table>
+		</center>
+	</body>
+</html>
